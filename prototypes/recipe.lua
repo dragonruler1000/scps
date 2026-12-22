@@ -81,5 +81,24 @@ data:extend
             }
         },
         results = { { type = "item", name = "good-fuel", amount = 1 } }
+    },
+    {
+        type = "recipe",
+        name = "portal",
+        auto_recycle = false,
+        energy_required = 2,
+        ingredients = {
+            {
+                type = "item",
+                name = "rocket-silo",
+                amount = 1,
+            },
+            {
+                type = "item",
+                name = "titanium-plate",
+                amount = 5
+            }
+        },
+        results = { { type = "item", name = "portal", amount = 1}}
     }
 })

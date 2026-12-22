@@ -90,5 +90,18 @@ data:extend
         inventory_move_sound = item_sounds.raw_fish_inventory_move,
         pick_sound = item_sounds.raw_fish_inventory_pickup,
         drop_sound = item_sounds.raw_fish_inventory_move
+    },
+    {
+        type = "item",
+        name = "portal",
+        icon = "__base__/graphics/icons/factorio-logo-11tiles.png",
+        subgroup = "scp-item",
+        order = "c[portal]",
+        stack_size = 1,
+        weight = 100 * kg,
+        inventory_move_sound = item_sounds.metal_large_inventory_move,
+        pick_sound = item_sounds.metal_large_inventory_pickup,
+        drop_sound = item_sounds.metal_large_inventory_move,
+        place_result = "portal"
     }
 })
