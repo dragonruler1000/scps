@@ -14,9 +14,8 @@ local acid_cloud_range = spawn_range
 local scp_ai_settings = function (size_in_group)
     return { destroy_when_commands_fail = true, size_in_group = size_in_group }
 end
-
-local scp_steering = function (a, b)
-    return { move = { radius = a }, stay = { radius = b } }
+local scp_steering = function (a, b, c)
+    return { move = { radius = a }, stay = { radius = b }, force_unit_fuzzy_goto_behavior = c }
 end
 
 local spawn_blocked_trigger = {
@@ -58,7 +57,7 @@ data:extend({
         icon_size = 15,
         order = "b-e-a",
         flags = { "placeable-player", "placeable-enemy", "placeable-off-grid", "not-repairable", "breaths-air" },
-        max_health = 1000,
+        max_health = 1000000,
         subgroup = "scp-enemies",
         resistances = {
             {
@@ -106,7 +105,7 @@ data:extend({
         collision_box = { { -2.5, -2.5 }, { 2.5, 2.5 } },
         selection_box = { { -2.5, -2.5 }, { 2.5, 2.5 } },
         damaged_trigger_effect = hit_effects.biter(),
-        steering = scp_steering(1.5, 3),
+        steering = scp_steering(1.5, 3, true),
         attack_parameters = {
             type = "projectile",
             range = 0.5,
