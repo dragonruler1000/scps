@@ -92,16 +92,94 @@ data:extend
         drop_sound = item_sounds.raw_fish_inventory_move
     },
     {
-        type = "item",
+        type = "item-with-label",
         name = "portal",
         icon = "__base__/graphics/icons/factorio-logo-11tiles.png",
-        subgroup = "scp-item",
+        subgroup = "scp-buildings",
         order = "c[portal]",
         stack_size = 1,
-        weight = 100 * kg,
+        weight = 200 * kg,
         inventory_move_sound = item_sounds.metal_large_inventory_move,
         pick_sound = item_sounds.metal_large_inventory_pickup,
         drop_sound = item_sounds.metal_large_inventory_move,
-        place_result = "portal"
+        place_result = "portal",
+        default_label_color = { r = 1, g = 0, b = 0, a = 1 },
+        draw_label_for_cursor_render = true,
+        custom_tooltip_fields = {
+            {
+                name = "warning",
+                value = { "discription.portal-warning" }
+            }
+        }
+    },
+    {
+        type = "item",
+        name = "portal-ring",
+        icon = "__base__/graphics/icons/factorio-logo-11tiles.png",
+        subgroup = "scp-item",
+        stack_size = 1,
+        weight = 50 * kg,
+        inventory_move_sound = item_sounds.metal_large_inventory_move,
+        pick_sound = item_sounds.metal_large_inventory_pickup,
+        drop_sound = item_sounds.metal_large_inventory_move
+    },
+    {
+        type = "item",
+        name = "portal-stab",
+        icon = "__base__/graphics/icons/factorio-logo-11tiles.png",
+        subgroup = "scp-item",
+        stack_size = 1,
+        weight = 20 * kg,
+        inventory_move_sound = item_sounds.metal_large_inventory_move,
+        pick_sound = item_sounds.metal_large_inventory_pickup,
+        drop_sound = item_sounds.metal_large_inventory_move
+    },
+    {
+        type = "item",
+        name = "Secure-containment-platform",
+        icon = "__base__/graphics/icons/factorio-logo-11tiles.png",
+        subgroup = "scp-item",
+        stack_size = 1,
+        weight = 20 * kg,
+        inventory_move_sound = item_sounds.metal_large_inventory_move,
+        pick_sound = item_sounds.metal_large_inventory_pickup,
+        drop_sound = item_sounds.metal_large_inventory_move
+    },
+    {
+        type = "item",
+        name = "power-bank",
+        icon = "__base__/graphics/icons/factorio-logo-11tiles.png",
+        subgroup = "scp-item",
+        stack_size = 1,
+        weight = 30 * kg,
+        inventory_move_sound = item_sounds.metal_large_inventory_move,
+        pick_sound = item_sounds.metal_large_inventory_pickup,
+        drop_sound = item_sounds.metal_large_inventory_move
+    },
+    {
+        type = "item",
+        name = "wormhole-gen",
+        icon = "__base__/graphics/icons/factorio-logo-11tiles.png",
+        subgroup = "scp-item",
+        stack_size = 1,
+        weight = 30 * kg,
+        inventory_move_sound = item_sounds.metal_large_inventory_move,
+        pick_sound = item_sounds.metal_large_inventory_pickup,
+        drop_sound = item_sounds.metal_large_inventory_move
+    },
+    {
+        type = "item",
+        name = "targeting-system",
+        icon = "__base__/graphics/icons/factorio-logo-11tiles.png",
+        subgroup = "scp-item",
+        stack_size = 1,
+        weight = 30 * kg,
+        inventory_move_sound = item_sounds.metal_large_inventory_move,
+        pick_sound = item_sounds.metal_large_inventory_pickup,
+        drop_sound = item_sounds.metal_large_inventory_move
     }
+    -- {
+    --     type = "item",
+    --     name = "dimensionl-science"
+    -- }
 })

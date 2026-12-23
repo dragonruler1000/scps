@@ -86,19 +86,189 @@ data:extend
         type = "recipe",
         name = "portal",
         auto_recycle = false,
-        energy_required = 2,
+        energy_required = 10,
         ingredients = {
             {
                 type = "item",
-                name = "rocket-silo",
-                amount = 1,
+                name = "portal-ring",
+                amount = 1
+            },
+            {
+                type = "item",
+                name = "portal-stab",
+                amount = 1
+            },
+            {
+                type = "item",
+                name = "Secure-containment-platform",
+                amount = 1
+            },
+            {
+                type = "item",
+                name = "power-bank",
+                amount = 1
+            },
+            {
+                type = "item",
+                name = "wormhole-gen",
+                amount = 1
+            },
+            {
+                type = "item",
+                name = "targeting-system",
+                amount = 1
+            }
+        },
+        results = { { type = "item", name = "portal", amount = 1 } }
+    },
+    {
+        type = "recipe",
+        name = "portal-ring",
+        auto_recycle = false,
+        energy_required = 2,
+        icon = "__base__/graphics/icons/factorio-logo-11tiles.png",
+        ingredients = {
+            {
+                type = "item",
+                name = "low-density-structure",
+                amount = 50
+            },
+            {
+                type = "item",
+                name = "steel-plate",
+                amount = 100
+            },
+            {
+                type = "item",
+                name = "copper-cable",
+                amount = 100
+            }
+        },
+        results = { { type = "item", name = "portal-ring", amount = 1 } }
+    },
+    {
+        type = "recipe",
+        name = "portal-stab",
+        auto_recycle = false,
+        energy_required = 3,
+        ingredients = {
+            {
+                type = "item",
+                name = "uranium-fuel-cell",
+                amount = 5
+            },
+            {
+                type = "item",
+                name = "efficiency-module-3",
+                amount = 10
+            },
+            {
+                type = "item",
+                name = "electric-engine-unit",
+                amount = 20
+            }
+        },
+        results = { { type = "item", name = "portal-stab", amount = 1 } }
+    },
+    {
+        type = "recipe",
+        name = "Secure-containment-platform",
+        auto_recycle = false,
+        energy_required = 3,
+        ingredients = {
+            {
+                type = "item",
+                name = "refined-concrete",
+                amount = 200
+            },
+            {
+                type = "item",
+                name = "steel-plate",
+                amount = 90
             },
             {
                 type = "item",
                 name = "titanium-plate",
-                amount = 5
+                amount = 10
+            },
+            {
+                type = "item",
+                name = "stone-wall",
+                amount = 50
             }
         },
-        results = { { type = "item", name = "portal", amount = 1}}
+        results = { { type = "item", name = "Secure-containment-platform", amount = 1 } }
+    },
+    {
+        type = "recipe",
+        name = "power-bank",
+        auto_recycle = false,
+        energy_required = 3,
+        ingredients = {
+            {
+                type = "item",
+                name = "accumulator",
+                amount = 50
+            },
+            {
+                type = "item",
+                name = "substation",
+                amount = 5
+            },
+            {
+                type = "item",
+                name = "battery",
+                amount = 50
+            }
+        },
+        results = { { type = "item", name = "power-bank", amount = 1 } }
+    },
+    {
+        type = "recipe",
+        name = "wormhole-gen",
+        auto_recycle = false,
+        energy_required = 3,
+        ingredients = {
+            {
+                type = "item",
+                name = "uranium-235",
+                amount = 20
+            },
+            {
+                type = "item",
+                name = "processing-unit",
+                amount = 100
+            },
+            {
+                type = "item",
+                name = "speed-module-3",
+                amount = 10
+            }
+        },
+        results = { { type = "item", name = "wormhole-gen", amount = 1 } }
+    },
+    {
+        type = "recipe",
+        name = "targeting-system",
+        auto_recycle = false,
+        energy_required = 3,
+        ingredients = {
+            {
+                type = "item",
+                name = "radar",
+                amount = 10
+            },
+            {
+                type = "item",
+                name = "processing-unit",
+                amount = 50
+            },
+            {
+                type = "item",
+                name = "advanced-circuit",
+                amount = 100
+            }
+        },
+        results = { { type = "item", name = "targeting-system",amount = 1}}
     }
 })

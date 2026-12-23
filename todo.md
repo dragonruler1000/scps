@@ -1,0 +1,2 @@
+- [ ] Add the licencing info in a way that it shows up in game if not the mod page
+- [ ] 
