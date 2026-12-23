@@ -6,9 +6,9 @@ make intermediary products for the portal
 - each should have its own tech
 - posibly add some custom science packs and a custom lab for them
 - some ideas for products are:
-  - portal ring
-  - portal stablizer
-  - sucure containment platform
-  - power bank
-  - wormhole generator
-  - targeting system
+  - [x] portal ring
+  - [x] portal stablizer
+  - [x] sucure containment platform
+  - [x] power bank
+  - [x] wormhole generator
+  - [x] targeting system
