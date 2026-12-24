@@ -37,5 +37,17 @@ data:extend({
         name = "scp-enemies",
         group = "scp-enimies",
         order = "a"
+    },
+    {
+        type = "item-subgroup",
+        name = "scp-weapons",
+        group = "scp-items",
+        order = "d"
+    },
+    {
+        type = "item-subgroup",
+        name = "scp-ammo",
+        group = "scp-items",
+        order = "e"
     }
 })

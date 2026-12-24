@@ -202,5 +202,73 @@ data:extend
         drop_sound = item_sounds.lab_inventory_move,
         place_result = "scp-lab",
         stack_size = 10
+    },
+    {
+        type = "gun",
+        name = "railgun",
+        icon = "__base__/graphics/icons/submachine-gun.png",
+        subgroup = "scp-weapons",
+        inventory_move_sound = item_sounds.weapon_large_inventory_move,
+        pick_sound = item_sounds.weapon_large_inventory_pickup,
+        drop_sound = item_sounds.weapon_large_inventory_move,
+        attack_parameters = {
+            type = "projectile",
+            ammo_categories = "eigen-railgun",
+            cooldown = 60,
+            shell_particle = {
+                name = "shell-particle",
+                direction_deviation = 0.1,
+                speed = 1,
+                speed_deviation = 0.03,
+                center = { 0, 0.1 },
+                creation_distance = -0.5,
+                starting_frame_speed = 0.4,
+                starting_frame_speed_deviation = 0.1
+            },
+            projectile_creation_distance = 1.125,
+            range = 80
+        },
+        stack_size = 1
+    },
+    {
+        type = "ammo",
+        name = "railgun-ammo",
+        icon = "__base__/graphics/icons/explosive-uranium-cannon-shell.png",
+        ammo_category = "eigen-railgun",
+        ammo_type = {
+            target_type = "direction",
+            clamp_position = true,
+            action = {
+                type = "line",
+                range = 80,
+                width = 2,
+                range_effects = {
+                    type = "create-explosion",
+                    entity_name = "eigen-railgun-beam",
+                    only_when_visible = true
+                },
+                action_delivery = {
+                    type = "instant",
+                    target_effects = {
+                        type = "instant",
+                        target_effects = {
+                            type = "damage",
+                            damage = { amount = 20000, type = "eigen" }
+                        },
+                        source_effects = {
+                            type = "create-explosion",
+                            entity_name = "explosion-gunshot",
+                            only_when_visible = true
+                        }
+                    }
+                }
+            }
+        },
+        subgroup = "scp-ammo",
+        inventory_move_sound = item_sounds.ammo_large_inventory_move,
+        pick_sound = item_sounds.ammo_large_inventory_pickup,
+        drop_sound = item_sounds.ammo_large_inventory_move,
+        stack_size = 10,
+        weight = 500 * kg
     }
 })
