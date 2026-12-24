@@ -86,6 +86,7 @@ data:extend
         type = "recipe",
         name = "portal",
         auto_recycle = false,
+        enabled = false,
         energy_required = 10,
         ingredients = {
             {
@@ -125,6 +126,7 @@ data:extend
         type = "recipe",
         name = "portal-ring",
         auto_recycle = false,
+        enabled = false,
         energy_required = 2,
         icon = "__base__/graphics/icons/factorio-logo-11tiles.png",
         ingredients = {
@@ -150,6 +152,7 @@ data:extend
         type = "recipe",
         name = "portal-stab",
         auto_recycle = false,
+        enabled = false,
         energy_required = 3,
         ingredients = {
             {
@@ -174,6 +177,7 @@ data:extend
         type = "recipe",
         name = "Secure-containment-platform",
         auto_recycle = false,
+        enabled = false,
         energy_required = 3,
         ingredients = {
             {
@@ -203,6 +207,7 @@ data:extend
         type = "recipe",
         name = "power-bank",
         auto_recycle = false,
+        enabled = false,
         energy_required = 3,
         ingredients = {
             {
@@ -227,6 +232,7 @@ data:extend
         type = "recipe",
         name = "wormhole-gen",
         auto_recycle = false,
+        enabled = false,
         energy_required = 3,
         ingredients = {
             {
@@ -251,6 +257,7 @@ data:extend
         type = "recipe",
         name = "targeting-system",
         auto_recycle = false,
+        enabled = false,
         energy_required = 3,
         ingredients = {
             {
@@ -269,6 +276,66 @@ data:extend
                 amount = 100
             }
         },
-        results = { { type = "item", name = "targeting-system",amount = 1}}
+        results = { { type = "item", name = "targeting-system", amount = 1 } }
+    },
+    {
+        type = "recipe",
+        name = "scp-lab",
+        auto_recycle = false,
+        enabled = false,
+        energy_required = 0.1,
+        ingredients = {
+            {
+                type = "item",
+                name = "electronic-circuit",
+                amount = 10
+            },
+            {
+                type = "item",
+                name = "iron-gear-wheel",
+                amount = 10
+            },
+            {
+                type = "item",
+                name = "transport-belt",
+                amount = 4
+            },
+            {
+                type = "item",
+                name = "titanium-plate",
+                amount = 30
+            }
+        },
+        results = { { type = "item", name = "scp-lab", amount = 1 } }
+    },
+    {
+        type = "recipe",
+        name = "dimensionl-science-pack",
+        auto_recycle = false,
+        enabled = false,
+        energy_required = 0.4,
+        ingredients = {
+            {
+                type = "item",
+                name = "titanium-plate",
+                amount = 20
+            },
+            {
+                type = "item",
+                name = "sulfur",
+                amount = 3
+            },
+            {
+                type = "item",
+                name = "advanced-circuit",
+                amount = 5
+            },
+            {
+                type = "item",
+                name = "electric-engine-unit",
+                amount = 6
+            }
+        },
+        results = { { type = "item", name = "dimensionl-science-pack", amount = 1 } }
     }
 })

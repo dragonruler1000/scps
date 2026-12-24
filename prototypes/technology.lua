@@ -68,5 +68,48 @@ data:extend({
                 { "chemical-science-pack", 1 }
             }
         }
+    },
+    {
+        type = "technology",
+        name = "portal-ring",
+        icon = "__base__/graphics/icons/factorio-logo-11tiles.png",
+        effects = {
+            {
+                type = "unlock-recipe",
+                recipe = "portal-ring"
+            }
+        },
+        prerequisites = { "renforced-walls", "chemical-science-pack" },
+        unit = {
+            count = 80,
+            time = 40,
+            ingredients = {
+                { "automation-science-pack", 1 },
+                { "logistic-science-pack", 1 },
+                { "chemical-science-pack", 1 }
+            }
+        }
+    },
+    {
+        type = "technology",
+        name = "portal-stab",
+        icon = "__base__/graphics/icons/factorio-logo-11tiles.png",
+        effects = {
+            {
+                type = "unlock-recipe",
+                recipe = "portal-stab"
+            }
+        },
+        prerequisites = {"portal-ring"},
+        unit = {
+            count = 80,
+            time = 40,
+            ingredients = {
+                { "automation-science-pack", 1 },
+                { "logistic-science-pack", 1 },
+                { "chemical-science-pack", 1 },
+                { "dimensionl-science-pack", 1 }
+            }
+        }
     }
 })

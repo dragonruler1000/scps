@@ -1,6 +1,13 @@
 require("util")
 local hit_effects = require("__base__.prototypes.entity.hit-effects")
 local sounds = require("__base__.prototypes.entity.sounds")
+local scp_lab = table.deepcopy(data.raw["lab"]["lab"])
+
+scp_lab.name = "scp-lab"
+scp_lab.inputs = {
+    "automation-science-pack", "logistic-science-pack", "military-science-pack", "chemical-science-pack",
+    "production-science-pack", "utility-science-pack", "space-science-pack", "dimensionl-science-pack"
+}
 
 data:extend({
     {
@@ -1028,4 +1035,5 @@ data:extend({
             rotate = false
         }
     },
+    scp_lab
 })

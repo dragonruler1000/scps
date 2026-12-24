@@ -1,5 +1,6 @@
 local item_sounds = require("__base__.prototypes.item_sounds")
 local sounds = require("__base__.prototypes.entity.sounds")
+local item_tints = require("__base__.prototypes.item-tints")
 data:extend
 ({
     {
@@ -177,9 +178,29 @@ data:extend
         inventory_move_sound = item_sounds.metal_large_inventory_move,
         pick_sound = item_sounds.metal_large_inventory_pickup,
         drop_sound = item_sounds.metal_large_inventory_move
+    },
+    {
+        type = "item",
+        name = "dimensionl-science-pack",
+        icon = "__base__/graphics/icons/space-science-pack.png",
+        subgroup = "scp-item",
+        stack_size = 1000,
+        weight = 1 * kg,
+        inventory_move_sound = item_sounds.science_inventory_move,
+        pick_sound = item_sounds.science_inventory_pickup,
+        drop_sound = item_sounds.science_inventory_move,
+        random_tint_color = item_tints.bluish_science
+    },
+    {
+        type = "item",
+        name = "scp-lab",
+        icon = "__base__/graphics/icons/lab.png",
+        subgroup = "scp-buildings",
+        order = "z[lab]",
+        inventory_move_sound = item_sounds.lab_inventory_move,
+        pick_sound = item_sounds.lab_inventory_pickup,
+        drop_sound = item_sounds.lab_inventory_move,
+        place_result = "scp-lab",
+        stack_size = 10
     }
-    -- {
-    --     type = "item",
-    --     name = "dimensionl-science"
-    -- }
 })
