@@ -100,7 +100,7 @@ data:extend({
                 recipe = "portal-stab"
             }
         },
-        prerequisites = {"portal-ring"},
+        prerequisites = { "portal-ring", "dimentinol-research" },
         unit = {
             count = 80,
             time = 40,
@@ -109,6 +109,147 @@ data:extend({
                 { "logistic-science-pack", 1 },
                 { "chemical-science-pack", 1 },
                 { "dimensionl-science-pack", 1 }
+            }
+        }
+    },
+    {
+        type = "technology",
+        name = "dimentinol-research",
+        icon = "__base__/graphics/icons/space-science-pack.png",
+        effects = {
+            {
+                type = "unlock-recipe",
+                recipe = "dimensionl-science-pack"
+            },
+            {
+                type = "unlock-recipe",
+                recipe = "scp-lab"
+            }
+        },
+        prerequisites = { "renforced-walls", "chemical-science-pack", "portal-ring" },
+        unit = {
+            count = 100,
+            time = 40,
+            ingredients = {
+                { "automation-science-pack", 1 },
+                { "logistic-science-pack", 1 },
+                { "chemical-science-pack", 1 }
+            }
+        }
+    },
+    {
+        type = "technology",
+        name = "Secure-containment-platform",
+        icon = "__base__/graphics/icons/factorio-logo-11tiles.png",
+        effects = {
+            {
+                type = "unlock-recipe",
+                recipe = "Secure-containment-platform"
+            }
+        },
+        prerequisites = { "portal-stab" },
+        unit = {
+            count = 150,
+            time = 40,
+            ingredients = {
+                { "automation-science-pack", 1 },
+                { "logistic-science-pack", 1 },
+                { "chemical-science-pack", 1 },
+                { "dimensionl-science-pack", 1 }
+            }
+        }
+    },
+    {
+        type = "technology",
+        name = "power-bank",
+        icon = "__base__/graphics/icons/factorio-logo-11tiles.png",
+        effects = {
+            {
+                type = "unlock-recipe",
+                recipe = "power-bank"
+            }
+        },
+        prerequisites = { "electric-energy-accumulators", "Secure-containment-platform" },
+        unit = {
+            count = 150,
+            time = 40,
+            ingredients = {
+                { "automation-science-pack", 1 },
+                { "logistic-science-pack", 1 },
+                { "chemical-science-pack", 1 },
+                { "production-science-pack", 1 },
+                { "dimensionl-science-pack", 1 }
+            }
+        }
+    },
+    {
+        type = "technology",
+        name = "wormhole-gen",
+        icon = "__base__/graphics/icons/factorio-logo-11tiles.png",
+        effects = {
+            {
+                type = "unlock-recipe",
+                recipe = "wormhole-gen"
+            }
+        },
+        prerequisites = { "speed-module-3", "power-bank" },
+        unit = {
+            count = 200,
+            time = 40,
+            ingredients = {
+                { "automation-science-pack", 1 },
+                { "logistic-science-pack", 1 },
+                { "chemical-science-pack", 1 },
+                { "production-science-pack", 1 },
+                { "dimensionl-science-pack", 1 }
+            }
+        }
+    },
+    {
+        type = "technology",
+        name = "targeting-system",
+        icon = "__base__/graphics/icons/factorio-logo-11tiles.png",
+        effects = {
+            {
+                type = "unlock-recipe",
+                recipe = "wormhole-gen"
+            }
+        },
+        prerequisites = { "wormhole-gen", "electric-engine" },
+        unit = {
+            count = 250,
+            time = 50,
+            ingredients = {
+                { "automation-science-pack", 1 },
+                { "logistic-science-pack", 1 },
+                { "chemical-science-pack", 1 },
+                { "production-science-pack", 1 },
+                { "dimensionl-science-pack", 1 }
+            }
+        }
+    },
+    {
+        type = "technology",
+        name = "portal",
+        icon = "__scps__/graphics/icons/portal.png",
+        icon_size = 16,
+        effects = {
+            {
+                type = "unlock-recipe",
+                recipe = "portal"
+            }
+        },
+        prerequisites = { "targeting-system", "military-3" },
+        unit = {
+            count = 250,
+            time = 50,
+            ingredients = {
+                { "automation-science-pack", 1 },
+                { "logistic-science-pack", 1 },
+                { "chemical-science-pack", 1 },
+                { "production-science-pack", 1 },
+                { "dimensionl-science-pack", 1 },
+                { "military-science-pack", 1 }
             }
         }
     }

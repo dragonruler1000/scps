@@ -1,4 +1,13 @@
 ---------------------------------------------------------------------------------------------------
+Version: 0.4.0
+Date: 2026-12-24
+  Major Features:
+    - removed the auto place controls for scp-682's spawner and made it so you have to place it your self
+    - added a full build line for the portal with a dedicated technology for each
+    - added a deicated science pack and lab for the portal line reaserches
+  Minor Features:
+    - Changed scp-682's health to 10000 to make it more of a boss fight
+---------------------------------------------------------------------------------------------------
 Version: 0.3.0
 Date: 2026-11-15
   Major Features:
