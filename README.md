@@ -14,5 +14,7 @@ I wanted to make a mod for factorio that added a few diffrent scps because i am 
 ![picture of all the items and entities added](pictures/2026-11-15-221929_hyprshot.png)
 ## Licencing
 all the scps used are recreated as closly a i can make them from the original scps
+
 "[SCP-682]( https://scpwiki.com/scp-682)" by Dr Gears and Epic Phail Spy, from the SCP Wiki. Source: https://scpwiki.com/scp-682. Licensed under [CC BY-SA](https://creativecommons.org/licenses/by-sa/3.0/).
+
 "[SCP-022-J](https://scp-wiki.wikidot.com/scp-022-j)" by DisaffectedFeline, from the SCP Wiki. Source: https://scpwiki.com/scp-022-j. Licensed under [CC BY-SA](https://creativecommons.org/licenses/by-sa/3.0/).

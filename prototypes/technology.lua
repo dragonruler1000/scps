@@ -239,7 +239,7 @@ data:extend({
                 recipe = "portal"
             }
         },
-        prerequisites = { "targeting-system", "military-3" },
+        prerequisites = { "targeting-system", "railgun-h" },
         unit = {
             count = 250,
             time = 50,
@@ -251,6 +251,88 @@ data:extend({
                 { "dimensionl-science-pack", 1 },
                 { "military-science-pack", 1 }
             }
+        }
+    },
+    {
+        type = "technology",
+        name = "railgun-h",
+        icon = "__base__/graphics/icons/factorio-logo-11tiles.png",
+        effects = {
+            {
+                type = "unlock-recipe",
+                recipe = "railgun-hard"
+            },
+            {
+                type = "unlock-recipe",
+                recipe = "railgun-rail"
+            },
+            {
+                type = "unlock-recipe",
+                recipe = "railgun-triger"
+            },
+            {
+                type = "unlock-recipe",
+                recipe = "railgun-stock"
+            },
+            {
+                type = "unlock-recipe",
+                recipe = "electromagnet"
+            },
+            {
+                type = "unlock-recipe",
+                recipe = "titanium-rod"
+            },
+            {
+                type = "unlock-recipe",
+                recipe = "eigen-railgun-ammo"
+            }
+        },
+        prerequisites = { "military-3" },
+        unit = {
+            count = 60,
+            time = 30,
+            ingredients = {
+
+                { "automation-science-pack", 1 },
+                { "logistic-science-pack", 1 },
+                { "chemical-science-pack", 1 },
+                { "production-science-pack", 1 },
+                { "dimensionl-science-pack", 1 },
+                { "military-science-pack", 1 }
+            }
+        }
+    },
+    {
+        type = "technology",
+        name = "railgun",
+        icon = "__base__/graphics/icons/factorio-logo-11tiles.png",
+        effects = {
+            {
+                type = "unlock-recipe",
+                recipe = "railgun"
+            }
+        },
+        prerequisites = { "railgun-h" },
+        research_trigger = {
+            type = "craft-item",
+            item = "railgun"
+        }
+    },
+    {
+        type = "technology",
+        name = "railgun-m",
+        icon = "__base__/graphics/icons/factorio-logo-11tiles.png",
+        effects = {
+            {
+                type = "unlock-recipe",
+                recipe = "railgun-multi"
+            }
+        },
+        prerequisites = { "railgun" },
+        research_trigger = {
+            type = "craft-item",
+            item = "railgun",
+            count = 4
         }
     }
 })

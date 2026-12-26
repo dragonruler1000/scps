@@ -8,6 +8,7 @@ scp_lab.inputs = {
     "automation-science-pack", "logistic-science-pack", "military-science-pack", "chemical-science-pack",
     "production-science-pack", "utility-science-pack", "space-science-pack", "dimensionl-science-pack"
 }
+scp_lab.minable = { mining_time = 0.2, result = "scp-lab" }
 
 data:extend({
     {
@@ -645,7 +646,7 @@ data:extend({
         collision_box = { { -0.29, -0.29 }, { 0.29, 0.29 } },
         selection_box = { { -0.5, -0.5 }, { 0.5, 0.5 } },
         damaged_trigger_effect = hit_effects.wall(),
-        minable = { mining_time = 0.3, result = "renforced-wall" },
+        minable = { mining_time = 0.3, result = "ti-wall" },
         fast_replaceable_group = "wall",
         max_health = 100,
         repair_speed_modifier = 2,

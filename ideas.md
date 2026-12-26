@@ -12,3 +12,6 @@ make intermediary products for the portal
   - [x] power bank
   - [x] wormhole generator
   - [x] targeting system
+  
+More anomolus weapons
+  - [ ] scp-1978-jp

@@ -57,7 +57,7 @@ data:extend({
         icon_size = 15,
         order = "b-e-a",
         flags = { "placeable-player", "placeable-enemy", "placeable-off-grid", "not-repairable", "breaths-air" },
-        max_health = 10000,
+        max_health = 1000000,
         subgroup = "scp-enemies",
         resistances = {
             {

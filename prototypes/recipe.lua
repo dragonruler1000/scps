@@ -337,5 +337,235 @@ data:extend
             }
         },
         results = { { type = "item", name = "dimensionl-science-pack", amount = 1 } }
+    },
+    {
+        type = "recipe",
+        name = "railgun-hard",
+        auto_recycle = false,
+        enabled = false,
+        energy_required = 10,
+        ingredients = {
+            {
+                type = "item",
+                name = "battery",
+                amount = 20
+            },
+            {
+                type = "item",
+                name = "railgun-rail",
+                amount = 4
+            },
+            {
+                type = "item",
+                name = "railgun-triger",
+                amount = 2
+            },
+            {
+                type = "item",
+                name = "railgun-stock",
+                amount = 2
+            },
+            {
+                type = "item",
+                name = "titanium-plate",
+                amount = 60
+            }
+        },
+        results = { { type = "item", name = "railgun", amount = 1, independent_probability = 0.33 } }
+    },
+    {
+        type = "recipe",
+        name = "railgun",
+        auto_recycle = false,
+        enabled = false,
+        energy_required = 10,
+        ingredients = {
+            {
+                type = "item",
+                name = "battery",
+                amount = 10
+            },
+            {
+                type = "item",
+                name = "railgun-rail",
+                amount = 2
+            },
+            {
+                type = "item",
+                name = "railgun-triger",
+                amount = 1
+            },
+            {
+                type = "item",
+                name = "railgun-stock",
+                amount = 1
+            },
+            {
+                type = "item",
+                name = "titanium-plate",
+                amount = 30
+            }
+        },
+        results = { { type = "item", name = "railgun", amount = 1 } }
+    },
+    {
+        type = "recipe",
+        name = "railgun-multi",
+        auto_recycle = false,
+        enabled = false,
+        energy_required = 10,
+        ingredients = {
+            {
+                type = "item",
+                name = "battery",
+                amount = 20
+            },
+            {
+                type = "item",
+                name = "railgun-rail",
+                amount = 4
+            },
+            {
+                type = "item",
+                name = "railgun-triger",
+                amount = 2
+            },
+            {
+                type = "item",
+                name = "railgun-stock",
+                amount = 2
+            },
+            {
+                type = "item",
+                name = "titanium-plate",
+                amount = 60
+            }
+        },
+        results = { { type = "item", name = "railgun", amount = 2, extra_count_fraction = 0.66 } }
+    },
+    {
+        type = "recipe",
+        name = "electromagnet",
+        auto_recycle = false,
+        enabled = false,
+        energy_required = 0.02,
+        ingredients = {
+            {
+                type = "item",
+                name = "titanium-plate",
+                amount = 1
+            },
+            {
+                type = "item",
+                name = "copper-cable",
+                amount = 2
+            }
+        },
+        results = { { type = "item", name = "electro-magnet", amount = 1 } }
+    },
+    {
+        type = "recipe",
+        name = "railgun-rail",
+        auto_recycle = false,
+        enabled = false,
+        energy_required = 4,
+        ingredients = {
+            {
+                type = "item",
+                name = "titanium-rod",
+                amount = 2
+            },
+            {
+                type = "item",
+                name = "electro-magnet",
+                amount = 8
+            },
+            {
+                type = "item",
+                name = "copper-cable",
+                amount = 1
+            }
+        },
+        results = { { type = "item", name = "railgun-rail", amount = 1, extra_count_fraction = 0.001 } }
+    },
+    {
+        type = "recipe",
+        name = "railgun-triger",
+        auto_recycle = false,
+        enabled = false,
+        energy_required = 4,
+        ingredients = {
+            {
+                type = "item",
+                name = "titanium-plate",
+                amount = 3
+            },
+            {
+                type = "item",
+                name = "plastic-bar",
+                amount = 2
+            }
+        },
+        results = { { type = "item", name = "railgun-triger", amount = 1, extra_count_fraction = 0.001 } }
+    },
+    {
+        type = "recipe",
+        name = "railgun-stock",
+        auto_recycle = false,
+        enabled = false,
+        energy_required = 4,
+        ingredients = {
+            {
+                type = "item",
+                name = "wood",
+                amount = 4
+            },
+            {
+                type = "item",
+                name = "titanium-plate",
+                amount = 1
+            }
+        },
+        results = { { type = "item", name = "railgun-stock", amount = 1, extra_count_fraction = 0.001 } }
+    },
+    {
+        type = "recipe",
+        name = "titanium-rod",
+        auto_recycle = true,
+        enabled = false,
+        energy_required = 0.25,
+        ingredients = {
+            {
+                type = "item",
+                name = "titanium-plate",
+                amount = 1
+            }
+        },
+        results = { { type = "item", name = "titanium-rod", amount = 1 } }
+    },
+    {
+        type = "recipe",
+        name = "eigen-railgun-ammo",
+        auto_recycle = false,
+        enabled = false,
+        energy_required = 16,
+        ingredients = {
+            {
+                type = "item",
+                name = "titanium-plate",
+                amount = 60
+            },
+            {
+                type = "item",
+                name = "atomic-bomb",
+                amount = 1
+            },
+            {
+                type = "item",
+                name = "uranium-rounds-magazine",
+                amount = 12
+            }
+        },
+        results = {{type = "item", name ="railgun-ammo", amount = 1}}
     }
 })

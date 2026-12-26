@@ -1,6 +1,7 @@
 local item_sounds = require("__base__.prototypes.item_sounds")
 local sounds = require("__base__.prototypes.entity.sounds")
 local item_tints = require("__base__.prototypes.item-tints")
+local item = "item"
 data:extend
 ({
     {
@@ -93,7 +94,7 @@ data:extend
         drop_sound = item_sounds.raw_fish_inventory_move
     },
     {
-        type = "item-with-label",
+        type = "item",
         name = "portal",
         icon = "__base__/graphics/icons/factorio-logo-11tiles.png",
         subgroup = "scp-buildings",
@@ -106,12 +107,6 @@ data:extend
         place_result = "portal",
         default_label_color = { r = 1, g = 0, b = 0, a = 1 },
         draw_label_for_cursor_render = true,
-        custom_tooltip_fields = {
-            {
-                name = "warning",
-                value = { "discription.portal-warning" }
-            }
-        }
     },
     {
         type = "item",
@@ -213,7 +208,7 @@ data:extend
         drop_sound = item_sounds.weapon_large_inventory_move,
         attack_parameters = {
             type = "projectile",
-            ammo_categories = "eigen-railgun",
+            ammo_category = "eigen-railgun",
             cooldown = 60,
             shell_particle = {
                 name = "shell-particle",
@@ -250,16 +245,13 @@ data:extend
                 action_delivery = {
                     type = "instant",
                     target_effects = {
-                        type = "instant",
-                        target_effects = {
-                            type = "damage",
-                            damage = { amount = 20000, type = "eigen" }
-                        },
-                        source_effects = {
-                            type = "create-explosion",
-                            entity_name = "explosion-gunshot",
-                            only_when_visible = true
-                        }
+                        type = "damage",
+                        damage = { amount = 20000, type = "eigen" }
+                    },
+                    source_effects = {
+                        type = "create-explosion",
+                        entity_name = "explosion-gunshot",
+                        only_when_visible = true
                     }
                 }
             }
@@ -270,5 +262,55 @@ data:extend
         drop_sound = item_sounds.ammo_large_inventory_move,
         stack_size = 10,
         weight = 500 * kg
+    },
+    {
+        type = "item",
+        name = "railgun-rail",
+        icon = "__base__/graphics/icons/factorio-logo-11tiles.png",
+        subgroup = "scp-item",
+        inventory_move_sound = item_sounds.metal_large_inventory_move,
+        pick_sound = item_sounds.metal_large_inventory_pickup,
+        drop_sound = item_sounds.metal_large_inventory_move,
+        stack_size = 3
+    },
+    {
+        type = item,
+        name = "railgun-triger",
+        icon = "__base__/graphics/icons/factorio-logo-11tiles.png",
+        subgroup = "scp-item",
+        inventory_move_sound = item_sounds.metal_large_inventory_move,
+        pick_sound = item_sounds.metal_large_inventory_pickup,
+        drop_sound = item_sounds.metal_large_inventory_move,
+        stack_size = 1
+    },
+    {
+        type = item,
+        name = "railgun-stock",
+        icon = "__base__/graphics/icons/factorio-logo-11tiles.png",
+        subgroup = "scp-item",
+        inventory_move_sound = item_sounds.metal_large_inventory_move,
+        pick_sound = item_sounds.metal_large_inventory_pickup,
+        drop_sound = item_sounds.metal_large_inventory_move,
+        stack_size = 1
+    },
+    {
+        type = item,
+        name = "electro-magnet",
+        icon = "__base__/graphics/icons/factorio-logo-11tiles.png",
+        subgroup = "scp-item",
+        inventory_move_sound = item_sounds.metal_small_inventory_move,
+        pick_sound = item_sounds.metal_small_inventory_pickup,
+        drop_sound = item_sounds.metal_small_inventory_move,
+        stack_size = 30
+    },
+    {
+        type = "item",
+        name = "titanium-rod",
+        icon = "__base__/graphics/icons/iron-stick.png",
+        subgroup = "scp-item",
+        inventory_move_sound = item_sounds.metal_small_inventory_move,
+        pick_sound = item_sounds.metal_small_inventory_pickup,
+        drop_sound = item_sounds.metal_small_inventory_move,
+        stack_size = 30
     }
 })
